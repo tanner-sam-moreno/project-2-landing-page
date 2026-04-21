@@ -1,0 +1,74 @@
+/* Body */
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #E7D8C9;
+  color: #1F1F1F;
+  line-height: 1.6;
+  padding: 20px;
+}
+
+/* Layout */
+main {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Headings */
+h1 {
+  font-family: 'Playfair Display', serif;
+  text-align: center;
+  margin-bottom: 20px;
+  color: #3B2418;
+  font-size: 2.5rem;
+  letter-spacing: 1px;
+}
+
+h2 {
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 10px;
+  color: #6B3E2E;
+  font-size: 1.5rem;
+}
+
+/* The sections */
+section {
+  background-color: #ffffff;
+  margin-bottom: 20px;
+  padding: 20px;
+  border-left: 6px solid #C48A4A;
+  border-radius: 6px;
+}
+
+/* Text spacing */
+p {
+  margin-bottom: 15px;
+}
+
+/* Lists */
+ul {
+  padding-left: 20px;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+/* Images */
+.image-row {
+  display: flex;
+  justify-content: center; /* centers them */
+  gap: 20px; /* space between images */
+}
+
+.image-row img {
+  width: 35%; /* side by side */
+  max-width: 350px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  margin-top: 20px;
+  padding: 10px;
+  color: #3B2418;
+}
